@@ -1,4 +1,4 @@
-# 👋 Hi there! I'm Bartosz MIAZEK
+# 👋 Hi there! I'm Bartosz Miazek
 
 🎓 **Computer Science Student** at **Gdańsk University of Technology**  
 💻 Passionate about software development, algorithms, and modern technologies.
@@ -8,15 +8,15 @@
 
 ## 🚀 About Me
 
-🎓 I’m a **Computer Science student at Gdańsk University of Technology** <br/>
 💻 I’m passionate about **software engineering**, **problem-solving**, and building creative digital solutions that make life easier.<br/>
 🏫 I’m the **website administrator** for the **Primary School in Role, Poland** → [www.szkola-role.pl](https://www.szkola-role.pl)  
 
 I enjoy learning about:
 - 🧠 **Algorithms and data structures**  
-- ⚙️ **Backend development** (Python,PHP)  
+- ⚙️ **Backend development** (Python, PHP)  
 - 🌐 **Web technologies** (React, Node.js, SQL, MongoDB)  
 - 🤖 **Artificial Intelligence** and **Machine Learning** fundamentals  
+- 🛡️ **Cybersecurity** (Cisco Certified — network defense, ethical hacking, threat management)  
 
 Outside of programming:
 - ⚽️ I’m passionate about **football** and I work as a **football referee**  
@@ -28,9 +28,9 @@ I’m always open to **collaborating on open-source projects**, **academic resea
 ---
 
 ## 🛠️ Tech Stack
-**Languages:** C/C++, Python, PHP, JS/Typescript </br>
-**Frameworks & Tools:** React, Vue </br>
-**Operating Systems:** MacOS/Windows  
+**Languages:** C/C++, Python, PHP, JS/TypeScript <br/>
+**Frameworks & Tools:** React, Vue <br/>
+**Operating Systems:** macOS / Windows  
 
 ---
 
